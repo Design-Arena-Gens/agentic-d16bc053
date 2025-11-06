@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, rgba(91, 107, 255, 0.15), transparent 45%),
+    radial-gradient(circle at bottom right, rgba(168, 85, 247, 0.15), transparent 40%), #0f172a;
+  color: #0f172a;
+}
+
+body.dark {
+  background: #020617;
+  color: #e2e8f0;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #5b6bff 0%, #a855f7 100%);
+  border-radius: 9999px;
+}
+
+.gradient-card {
+  background: linear-gradient(142deg, rgba(91, 107, 255, 0.12) 0%, rgba(168, 85, 247, 0.12) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(14px);
+}
+
+.card {
+  @apply rounded-3xl border border-white/10 bg-white/30 p-6 shadow-xl backdrop-blur;
+}
+
+.card-dark {
+  @apply rounded-3xl border border-white/5 bg-slate-900/70 p-6 shadow-2xl backdrop-blur;
+}
+
+button:disabled {
+  @apply opacity-60 cursor-not-allowed;
+}
